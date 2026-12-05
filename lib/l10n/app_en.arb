@@ -1,0 +1,172 @@
+{
+  "@@locale": "en",
+  "appTitle": "Learnly",
+  "tabBrowse": "Browse",
+  "tabLearning": "My learning",
+  "tabSettings": "Settings",
+  "searchHint": "Search courses",
+  "allCategories": "All",
+  "loadFailed": "Could not load courses.",
+  "retry": "Retry",
+  "noResults": "No courses match your search.",
+  "levelBeginner": "Beginner",
+  "levelIntermediate": "Intermediate",
+  "levelAdvanced": "Advanced",
+  "minutesShort": "{count} min",
+  "@minutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonsCount": "{count, plural, =1{1 lesson} other{{count} lessons}}",
+  "@lessonsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "instructorBy": "By {name}",
+  "@instructorBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "enrol": "Enrol",
+  "enrolled": "Enrolled",
+  "continueLearning": "Continue",
+  "startCourse": "Start course",
+  "unenrol": "Unenrol",
+  "unenrolTitle": "Unenrol from this course?",
+  "unenrolBody": "Your lesson progress, quiz attempts and rating for this course will be deleted.",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "lessonsHeader": "Lessons",
+  "quizHeader": "Course quiz",
+  "quizLockedHint": "Finish all lessons to unlock the quiz.",
+  "enrolToUnlock": "Enrol to track progress and take the quiz.",
+  "takeQuiz": "Take quiz",
+  "retakeQuiz": "Retake quiz",
+  "bestScore": "Best score: {percent}%",
+  "@bestScore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "attemptsCount": "{count, plural, =1{1 attempt} other{{count} attempts}}",
+  "@attemptsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "markComplete": "Mark as complete",
+  "markIncomplete": "Mark as not complete",
+  "lessonCompleted": "Completed",
+  "percentComplete": "{percent}% complete",
+  "@percentComplete": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonsProgress": "{done} of {total} lessons",
+  "@lessonsProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "courseCompleted": "Course completed",
+  "rateCourse": "Rate this course",
+  "yourRating": "Your rating",
+  "ratingSummary": "{average} ({count})",
+  "@ratingSummary": {
+    "placeholders": {
+      "average": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyLearningTitle": "You have not enrolled yet",
+  "emptyLearningBody": "Pick a course from Browse and it will show up here with your progress.",
+  "goBrowse": "Browse courses",
+  "questionOf": "Question {current} of {total}",
+  "@questionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "next": "Next",
+  "previous": "Previous",
+  "submit": "Submit",
+  "answerAllToSubmit": "Answer every question to submit.",
+  "quizPassed": "Passed",
+  "quizFailed": "Not passed yet",
+  "scoreLine": "{correct} of {total} correct ({percent}%)",
+  "@scoreLine": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "passMark": "Pass mark: {percent}%",
+  "@passMark": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewHeader": "Review",
+  "yourAnswer": "Your answer",
+  "correctAnswer": "Correct answer",
+  "backToCourse": "Back to course",
+  "tryAgain": "Try again",
+  "resultNotSaved": "This attempt could not be saved.",
+  "saveFailed": "Could not save your progress. Please try again.",
+  "quizBlocked": "Enrol and finish every lesson to take this quiz.",
+  "courseNotFound": "Course not found.",
+  "settingsLanguage": "Language",
+  "languageEnglish": "English",
+  "languageArabic": "العربية",
+  "settingsTheme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "lessonLabel": "Lesson {number}",
+  "@lessonLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  }
+}
